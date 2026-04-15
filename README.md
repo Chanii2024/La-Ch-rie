@@ -1,16 +1,50 @@
-# React + Vite
+# La Chérie
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+La Chérie is a premium web application designed for a sophisticated boutique or cafe experience. It features a modern, responsive interface built with React and Vite, focusing on visual elegance and seamless user interaction.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React (Vite)
+- Tailwind CSS
+- CSS3 (Vanilla)
+- Firebase (Hosting and Backend)
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fully responsive design for all device sizes.
+- Custom-built UI components with premium aesthetics.
+- Dynamic menu and gallery showcase.
+- Integrated order form with validation.
+- Firebase integration for scalable hosting.
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- src/components: Reusable UI elements such as Hero, Menu, and OrderForm.
+- src/assets: Static resources and branding assets.
+- dist: Production-ready build files.
+
+## Getting Started
+
+1. Clone the repository.
+2. Install dependencies using:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Deployment
+
+The project is configured for Firebase Hosting. To deploy:
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+2. Deploy to Firebase:
+   ```bash
+   firebase deploy
+   ```
+
+Note: This project adheres to clean code standards and follows a strict design protocol for a premium feel.
